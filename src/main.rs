@@ -334,7 +334,7 @@ async fn main() {
             .cyan()
     );
     println!("\nConfiguration:");
-    println!("  • Total requests per endpoint: 1000");
+    println!("  • Total requests per endpoint: 10");
     println!("  • Rate limit: 10 requests/sec");
     println!("  • RPC Method: getBlockHeight");
     println!(
@@ -354,7 +354,7 @@ async fn main() {
             format!("https://mainnet.helius-rpc.com/?api-key={}", helius_key),
             "Helius",
         ),
-        ("https://rpc.whistle.ninja/rpc".to_string(), "Whistle"),
+        ("https://rpc.whistle.ninja/rpc".to_string(), "WHISTLE"),
     ];
 
     let num_requests = 10;

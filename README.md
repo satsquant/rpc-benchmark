@@ -6,7 +6,7 @@ Benchmarks 10 (customizable) requests across QuickNode, Helius, and Whistle RPC 
 
 1. **Setup API keys**
 ```bash
-# Edit .env with your actual Quicknode and Helius API keys
+# Edit .env with your actual Quicknode URL and Helius API keys
 ```
 
 2. **Run**
@@ -18,13 +18,14 @@ cargo run --release
 
 Edit `.env`:
 ```bash
-QUICKNODE_API_KEY=your_key_here
+QUICKNODE_RPC_URL=your_qn_url_here
 HELIUS_API_KEY=your_key_here
 ```
 
 Get API keys:
 - QuickNode: https://www.quicknode.com/
 - Helius: https://www.helius.dev/
+- No API key needed for WHISTLE: https://whistle.ninja/
 
 ## Output
 
